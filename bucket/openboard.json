@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "description": "A modern local-first project manager, with a CLI and MCP server for AI agents.",
+    "homepage": "https://igorsyrbu.github.io/openboard/",
+    "license": "MIT",
+    "notes": [
+        "Data is stored in %APPDATA%\\OpenBoard\\OpenBoard.sqlite and survives updates/uninstall.",
+        "Don't use Settings > General > 'Add openboard to PATH'; Scoop already provides the 'openboard' shim.",
+        "MCP: claude mcp add openboard -- openboard mcp"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/igorsyrbu/openboard/releases/download/v0.2.0/OpenBoard-0.2.0-windows-x64.zip",
+            "hash": "18d1881cd93a61008357035975ece71a434a254d1bdbe516f60ff00795740bd5"
+        },
+        "arm64": {
+            "url": "https://github.com/igorsyrbu/openboard/releases/download/v0.2.0/OpenBoard-0.2.0-windows-arm64.zip",
+            "hash": "7c9707e84b7ebd8db97171eb20e30c11540401a35dfd817c74e0570562c3f191"
+        }
+    },
+    "bin": "bin\\openboard.exe",
+    "shortcuts": [
+        [
+            "OpenBoard.exe",
+            "OpenBoard"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/igorsyrbu/openboard"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/igorsyrbu/openboard/releases/download/v$version/OpenBoard-$version-windows-x64.zip",
+                "hash": {
+                    "url": "https://api.github.com/repos/igorsyrbu/openboard/releases/tags/v$version",
+                    "jsonpath": "$.assets[?(@.name == 'OpenBoard-$version-windows-x64.zip')].digest"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/igorsyrbu/openboard/releases/download/v$version/OpenBoard-$version-windows-arm64.zip",
+                "hash": {
+                    "url": "https://api.github.com/repos/igorsyrbu/openboard/releases/tags/v$version",
+                    "jsonpath": "$.assets[?(@.name == 'OpenBoard-$version-windows-arm64.zip')].digest"
+                }
+            }
+        }
+    }
+}
