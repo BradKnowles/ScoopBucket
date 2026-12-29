@@ -1,5 +1,5 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "A modern local-first project manager, with a CLI and MCP server for AI agents.",
     "homepage": "https://igorsyrbu.github.io/openboard/",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/igorsyrbu/openboard/releases/download/v0.2.0/OpenBoard-0.2.0-windows-x64.zip",
-            "hash": "18d1881cd93a61008357035975ece71a434a254d1bdbe516f60ff00795740bd5"
+            "url": "https://github.com/igorsyrbu/openboard/releases/download/v0.3.0/OpenBoard-0.3.0-windows-x64.zip",
+            "hash": "d8aed2cbbc715a89f5c444316fa873f671d61c537767a41f0020b5579adbc06a"
         },
         "arm64": {
-            "url": "https://github.com/igorsyrbu/openboard/releases/download/v0.2.0/OpenBoard-0.2.0-windows-arm64.zip",
-            "hash": "7c9707e84b7ebd8db97171eb20e30c11540401a35dfd817c74e0570562c3f191"
+            "url": "https://github.com/igorsyrbu/openboard/releases/download/v0.3.0/OpenBoard-0.3.0-windows-arm64.zip",
+            "hash": "0621914ef3fe33087721733f0fbd010638ced510f15068fe37504edc1a62bd1c"
         }
     },
     "bin": "bin\\openboard.exe",
